@@ -30,8 +30,10 @@ int main()
 
     Cricketer* kohli = new Cricketer;
 
-    kohli->jersey_no = dhoni->jersey_no;    //// Copying data manually
-    kohli->country = dhoni->country;
+    // kohli->jersey_no = dhoni->jersey_no;    //// Copying data manually
+    // kohli->country = dhoni->country;
+
+    *kohli = *dhoni; // Copying data
 
     delete dhoni;   //deleting dhoni object
 
