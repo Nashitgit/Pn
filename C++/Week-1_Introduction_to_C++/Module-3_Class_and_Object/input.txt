@@ -1,2 +1,3 @@
-5
-10 200 30 40 5
+hi bye
+hello mello
+
