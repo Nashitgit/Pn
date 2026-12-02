@@ -4,11 +4,7 @@ s+= -> append another string.
 s.append() -> append another string.
 s.push_back() -> add character to the last of the string.
 s.pop_back() -> remove the last character of the string.
-s= -> assign string.
-s.assign() -> assign string.
-s.erase() -> erase characters from the string.
-s.replace() -> replace a portion of the string.
-s.insert() -> insert a portion to a specific position.
+
 
  */
 
@@ -29,7 +25,7 @@ int main()
     s[16] = 'b'; //এটা add হবেনা কারণ এভাবে size extend হয়না, string size এর ভিতরে change হবে। +=, append, push_back এগুলো দিয়ে হয়
 
 
-    s.pop_back(); 
+    s.pop_back(); //remove the last character of the string.
 
     cout << s << endl;
 
