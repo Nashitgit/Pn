@@ -14,7 +14,7 @@ int main()
 
     cin.ignore(); //input এ enter থাকলে getline ব্যবহার করতে গেলে ignore ব্যবহার করতে হবে
 
-    getline(cin, s); // syntax for string type
+    getline(cin, s); // syntax for string with space 
 
 
     cout << s << endl;
