@@ -8,8 +8,8 @@ int main()
     getline(cin, s);
     cout << s << endl;
 
-    stringstream s1(s); //stringstream পুরো sentence থেকে word by word বের করে
-    string word;  // word নামে string নিয়েছি
+    stringstream s1(s); //stringstream এর object s1 করলাম। stringstream পুরো sentence থেকে word by word বের করে
+    string word;  // var word নামে string নিয়েছি
     // s1 >> word; // will give first word . দেয়ার পর ভিতরে নিজে থেকে মুছে দেয়
     // cout << word << endl;
 
