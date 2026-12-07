@@ -20,7 +20,7 @@ int main()
     cout << t << endl;
 
     //way - 4
-    string s5(5, 'A');
+    string s5(5, 'A'); //will print AAAAA
 
 
     cout << s << endl;

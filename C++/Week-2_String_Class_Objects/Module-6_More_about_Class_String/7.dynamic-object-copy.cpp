@@ -1,4 +1,4 @@
-// From module 3.5 problem
+// From module 3.5 Practice problem
 
 #include<bits/stdc++.h>
 using namespace std;
@@ -32,7 +32,7 @@ int main()
     // kohli->country = dhoni->country;
     // kohli->jersey = dhoni->jersey; // এভাবে dynamic object copy করলে delete করার পরেও থাকবে
 
-    *kohli = *dhoni; //dereference করে copy করলে সবই থাকবে
+    *kohli = *dhoni; //dereference করে copy করলে সবই থাকবে। কারণ এখন address না, পুরো object থাকছে
 
     delete dhoni;   
 
