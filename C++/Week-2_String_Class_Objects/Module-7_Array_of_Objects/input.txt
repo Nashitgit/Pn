@@ -1,7 +1,7 @@
 6
-Sakib 15 89
-Rakib 18 65
-Akib 27 75
-Sifat 12 84
-Rifat 11 83
-Ifat 19 93
+Sakib 15 99
+Rakib 18 99
+Akib 27 89
+Sifat 12 78
+Rifat 11 89
+Ifat 19 78

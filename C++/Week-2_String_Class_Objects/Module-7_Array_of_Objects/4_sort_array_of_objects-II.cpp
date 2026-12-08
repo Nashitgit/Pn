@@ -24,6 +24,7 @@ bool cmp(Student l, Student r)   // এখানে sort function থেকে �
     // }
 
     return l.roll > r.roll;  //Shortcut
+    // return l.marks >= r.marks;  //if marks is equal
 
 }
 
