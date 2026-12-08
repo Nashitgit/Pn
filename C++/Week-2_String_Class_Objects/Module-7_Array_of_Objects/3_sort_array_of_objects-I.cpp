@@ -1,4 +1,24 @@
 
+/*
+INPUT
+6
+Sakib 15 89
+Rakib 18 65
+Akib 27 75
+Sifat 12 84
+Rifat 11 83
+Ifat 19 93
+
+
+OUTPUT
+Rakib 18 65
+Akib 27 75
+Rifat 11 83
+Sifat 12 84
+Sakib 15 89
+Ifat 19 93
+
+ */
 
 #include <bits/stdc++.h>
 using namespace std;
@@ -44,3 +64,4 @@ int main()
 
     return 0;
 }
+
