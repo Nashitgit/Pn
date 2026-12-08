@@ -1,7 +1,7 @@
-3
-Sakib Khan
-15 89
-Rakib Hossain
-18 65
-Akib Chowdhury
-27 75
+6
+Sakib 15 89
+Rakib 18 65
+Akib 27 75
+Sifat 12 84
+Rifat 11 83
+Ifat 19 93
