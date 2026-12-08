@@ -53,7 +53,9 @@ bool cmp(Student l, Student r)   // এখানে sort function থেকে �
     //     }
     // }
 
-    if (l.marks == r.marks)
+    // cout << "Hello" << endl; // এভাবে check করা যায় sort function কতবার cmp function কে call করেছে
+
+    if (l.marks == r.marks) //Shortcut
     {
         return l.roll < r.roll;
     }

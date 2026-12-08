@@ -32,7 +32,7 @@ public:
 
 //compare function return boolean data type
 
-bool cmp(Student l, Student r)   // এখানে sort function থেকে নিজের মত করে যেকোনো ২টি করে element পাঠায় এবং মিলায় কোনভাবে sort করতে চায়। true return হলে sort function বুঝে serial ঠিক আছে , নাহলে sort function sorting করে
+bool cmp(Student l, Student r)   // Custom Function.  এখানে sort function থেকে নিজের মত করে যেকোনো ২টি করে element পাঠায় এবং মিলায় কোনভাবে sort করতে চায়। true return হলে sort function বুঝে serial ঠিক আছে , নাহলে sort function sorting করে
 {
     if(l.marks < r.marks) //sorting based on marks
     {
