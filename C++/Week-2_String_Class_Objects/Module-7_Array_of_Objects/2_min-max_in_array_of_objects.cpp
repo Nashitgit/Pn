@@ -12,7 +12,7 @@ int main()
 {
     int n;
     cin >> n;   
-    Student a[n];
+    Student a[n]; //array of object declare
 
     for (int i = 0; i < n; i++)
     {

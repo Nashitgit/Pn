@@ -18,7 +18,7 @@ int main()
 
     // int a[5]; //datatype arrayName[size];
 
-    Student a[n];
+    Student a[n]; //array of object declare
 
     for (int i = 0; i < n; i++)
     {
