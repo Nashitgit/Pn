@@ -17,11 +17,11 @@ class Student
 bool cmp(Student l, Student r)
 {
  
-    if(l.math_marks+l.eng_marks == r.math_marks+r.eng_marks)
+    if(l.math_marks+l.eng_marks == r.math_marks+r.eng_marks) //যদি Total marks  সমান হয় id অনুযায়ী ascending sort
     {
         return l.id < r.id;
     }
-    else
+    else // total marks অনুযায়ী descending sort
     {
         return l.math_marks+l.eng_marks > r.math_marks+r.eng_marks;
     }
