@@ -1,0 +1,13 @@
+/**
+ Asymptotic Notations:
+    - Omega Notaion -> Best Case
+    - Theta Notation -> Average Case
+    - Big O notation -> Worst Case
+
+
+    Rules to Calculate time compelxity
+    - Always take the worst case 
+    - Ignore the constant  ex: (for i = 0; i < 2n/n-1...). here constant 2, 1 
+
+ */
+
