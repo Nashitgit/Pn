@@ -16,6 +16,8 @@ int main()
         }
     }
 
+    // sort(a, a+n) // sort থাকলে complexity: O(nlogn)
+
 
     return 0;
 }
