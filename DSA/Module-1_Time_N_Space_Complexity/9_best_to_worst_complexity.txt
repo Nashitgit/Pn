@@ -1,0 +1,12 @@
+
+কোনটা ভালো বের করার সহজ উপায় হচ্ছে N এর একটি মান ধরে compare
+
+let N = 1000
+
+                                Operations
+constant:       O(1)        -> 1
+Logarithmic:    O(logN)     -> 10
+square root:    O(sqrt(N))  -> 100
+Linear:         O(N)        -> 1000
+Linearithmic:   O(NlogN)    -> 10000
+quadratic:      O(N*n)      -> 1000000
