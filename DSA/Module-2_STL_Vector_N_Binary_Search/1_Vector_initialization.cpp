@@ -4,6 +4,31 @@
 //Vector is a part of STL.
 // Vector is one kind of array, it works with dynamic array
 
+/**
+ * Vector Initialization
+ * 
+ vector<type>v;
+Construct a vector with 0 elements.
+O(1)
+
+vector<type>v(N);
+Construct a vector with N elements.
+O(N)
+
+vector<type>v(N,V);
+Construct a vector with N elements and the value will be V.
+O(N)
+
+vector<type>v(v2);
+Construct a vector by copying another vector v2.
+O(N)
+
+vector<type>v(A,A+N);
+Construct a vector by copying all elements from an array A of size N.
+O(N)
+
+
+ */
 
 #include<bits/stdc++.h>
 using namespace std;
