@@ -13,15 +13,15 @@ int main()
 
     vector<int> v1; //type-1      
 
-    vector<int> v2(5); //type-2
+    vector<int> v2(5); //type-2 : v2(size=5)
 
-    vector<int> v3(5,1); //type-3    v(size 5, array এর সবগুলো value 1
+    vector<int> v3(5,1); //type-3    v3(size=5, array এর সবগুলো value 1)
 
 
-    vector<int> v4 (v); // type-4 : v vector এর সবকিছু v2 তে copy
+    vector<int> v4 (v); // type-4 : v vector এর সবকিছু v4 এ copy
 
     int a[5] = {1,2,3,4,5}; 
-    vector<int> v5(a,a+5); //type-5 : a এর সবকিছু v তে copy
+    vector<int> v5(a,a+5); //type-5 : a এর সবকিছু v5 তে copy
 
     vector<int> v6 = {1,2,3,4,5}; // type-6
 
