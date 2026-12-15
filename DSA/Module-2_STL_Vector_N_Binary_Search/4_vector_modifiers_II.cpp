@@ -29,9 +29,9 @@ int main()
         cout << x << " ";
     }
 
-    //find. f
-    auto it = find(v.begin(),v.end(),200);
-    if(it == v.end()) //iterator vector এর শেষে গেলে
+    //find. 
+    auto it = find(v.begin(),v.end(),200); //vector এর শুরু থেকে শেষ পর্যন্ত 200 খুঁজছি
+    if(it == v.end()) //iterator pointer vector এর শেষে গেলে not found
     {
         cout << "Not Found";
     }

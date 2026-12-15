@@ -60,8 +60,7 @@ int main()
     v.insert(v.begin()+2, 100); // 2th নম্বর index এ 100 insert
     //multiple element insert করা যায়
     vector<int> v3 = {2,4,7};
-    v.insert(v.begin()+2, v3.begin(),v3.end()); // 2th number index এ multiple value insert
-    
+    v.insert(v.begin()+2, v3.begin(),v3.end()); // 2th number index এ multiple value insert. v3 শুরু থেকে শেষ পর্যন্ত insert   
     //position অনুযায়ী element erase করে
     v.erase(v.begin() + 1); // 1th number index থেকে value delete
     //multiple delete করা যায়। (starting, ending)
