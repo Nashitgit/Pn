@@ -45,8 +45,8 @@ int main()
 
     vector<int> v4 (v); // type-4 : v vector এর সবকিছু v4 এ copy
 
-    int a[5] = {1,2,3,4,5}; 
-    vector<int> v5(a,a+5); //type-5 : a এর সবকিছু v5 তে copy
+    int a[5] = {1,2,3,4,5}; // array copy করে vector এ রাখতে পারি
+    vector<int> v5(a,a+5); //type-5 : a array এর সবকিছু v5 তে copy
 
     vector<int> v6 = {1,2,3,4,5}; // type-6
 

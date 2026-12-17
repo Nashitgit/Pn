@@ -47,7 +47,7 @@ int main()
     cout << v[2] ; // 2 index এর value print করবে
     // আবার যদি নতুন value push করি তাহলে 0th index থেকেই আগের value সরিয়ে রাখা শুরু করবে
 
-    v.empty(); // return true/false
+    v.empty(); // return 1/0 (true/false)
 
     v.resize(2); // size adjust করে বাড়ানো কমানো যায়
     v.resize(10); // বাকি ঘরগুলোতে 0 থাকবে
