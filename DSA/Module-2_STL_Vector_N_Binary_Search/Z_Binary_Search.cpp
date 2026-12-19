@@ -68,7 +68,8 @@ int main()
         {
             cout << "not found" << endl;
         }
-    }
+    }                                       // Total Complexity = O(N) + O(NlogN) + O(QLogN) => O(NlogN) 
+                                            //                      operation: 10^5 *log(10^5)=>1.7*10^5
 
 
     return 0;
