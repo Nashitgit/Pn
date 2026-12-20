@@ -1,0 +1,8 @@
+Array
+    - Fixed Size
+    - Sequential Memory Allocation
+
+array, Vector sequentially memory allocation করে।
+int a[5] = total 20bytes, 1element 4 bytes করে জায়গা নেয় memory address হবে, for 0th index: 100,101,102,103 for 1th index  104..., for 2th index 108...
+
+- With Vector we have solved the fixed size problem
