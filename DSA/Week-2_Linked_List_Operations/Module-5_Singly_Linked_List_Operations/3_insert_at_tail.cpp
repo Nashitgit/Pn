@@ -18,7 +18,7 @@ void insert_at_tail(Node* &head, int val)
     Node* new_node = new Node(val);
 
     Node* tmp = head;  
-    while(tmp->next != NULL) //যেই node এর next Null সেটাই আমাদের last node
+    while(tmp->next != NULL) //যেই node এর next এ Null আছে সেটাই আমাদের last node
     {
         tmp = tmp->next;
     } // now tmp is in last node
