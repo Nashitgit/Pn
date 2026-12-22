@@ -15,7 +15,7 @@ class Node
     }
 };
 
-void insert_at_head(Node* &head, int val)
+void insert_at_head(Node* &head, int val) //&head কারণ head pointer change হবে 
 {
     Node* new_node = new Node(val); // new Node created
     new_node->next = head;         //new node এর next এ head রেখে দেওয়া মানেই তো linked list এর সাথে connect হয়ে গেল
