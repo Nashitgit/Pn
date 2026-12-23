@@ -1,5 +1,12 @@
 //এখানে সব function দিয়ে করব 
 
+/*
+    - শুরুতে new node নিব
+    - new node এর next এ head রেখে দিব
+    - এখন new node কে head করে দিব
+*/
+
+
 #include<bits/stdc++.h>
 using namespace std;
 class Node
@@ -24,11 +31,11 @@ void insert_at_head(Node* &head, int val) //&head কারণ head pointer chan
 
 void print_linked_list(Node* head)
 {
-    Node* tmp = head;
-    while(tmp != NULL)
+    Node* tmp = head; //  temporary pointer এ head নিব যেন head change না হয়
+    while(tmp != NULL) // pointer Null পর্যন্ত যেয়ে break করবে
     {
         cout << tmp->val << endl;
-        tmp = tmp->next;
+        tmp = tmp->next;    // tmp একবার করে পরের node এ যাবে
     }
 }
 

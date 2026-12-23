@@ -1,9 +1,8 @@
 /**
  * let idx = 2,
- 
     - দেয়া index এর আগের index এ থামতে হবে
     - existing 2nd node এর সাথে disconnect
-    - 2nd node এ আসা new node এর সাথে ঠিক পরের node connect(যেই node disconnet তার সাথে)
+    - প্রথমে 2nd node এ আসা new node এর সাথে ঠিক পরের node connect(যেই node disconnet তার সাথে) করতে হবে। তারপরে আগের node এর সাথে connect নাহলে পরের node হারিয়ে যাবে
     - 2nd node এ আসা new node এর সাথে ঠিক আগের 1st node connect
  */
 

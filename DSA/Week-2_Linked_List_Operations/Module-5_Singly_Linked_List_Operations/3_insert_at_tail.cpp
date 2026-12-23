@@ -1,3 +1,8 @@
+/***
+    - new node নিব
+    - যেই node এর next এ null আছে সেটা last node
+    - last node এর next এ new node বসবে 
+ */
 #include<bits/stdc++.h>
 using namespace std;
 class Node
