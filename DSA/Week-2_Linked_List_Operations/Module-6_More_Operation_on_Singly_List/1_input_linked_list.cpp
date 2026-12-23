@@ -54,7 +54,7 @@ int main()
     int val;
     while(true) // O(n)
     {
-        cin >> val;
+        cin >> val; // taking user input
         if(val == -1)
         {
             break;
