@@ -1,6 +1,11 @@
+
+
 //head node কে deleteNode
 //head কে ঠিক পরের node এ shift
 //delete node
+
+
+//node delete না করলেও হয়, কারণ linked list এ কোনো effect পড়েনা। delete করা good practice
 
 #include<bits/stdc++.h>
 using namespace std;
@@ -47,7 +52,7 @@ void delete_at_head(Node* &head)
 {
     Node* deletenode = head; //head node কে deleteNode
     head = head->next; //head কে ঠিক পরের node এ shift
-    delete deletenode; //node delete
+    delete deletenode; //node delete . dynamic array,object,node এগুলোকে delete keyword দিয়ে delete করা যায়
 }
 
 int main()
