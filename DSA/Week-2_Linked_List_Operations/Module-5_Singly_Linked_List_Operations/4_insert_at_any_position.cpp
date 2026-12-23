@@ -22,7 +22,7 @@ class Node
 };
 
 void insert_at_any_pos(Node* head, int idx, int val) //এখানে head change হবেনা তাই & নাই, & দিয়ে রাখলে সমস্যা নাই
-{
+{                                   //COMPLEXITY: O(N)
     Node* new_node = new Node(val);
                     
     Node* tmp = head;

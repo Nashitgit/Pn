@@ -17,7 +17,7 @@ class Node
     }
 };
 
-void insert_at_tail(Node* &head, int val)
+void insert_at_tail(Node* &head, int val) //COMPLEXITY: O(n)
 {
     Node* new_node = new Node(val);
 

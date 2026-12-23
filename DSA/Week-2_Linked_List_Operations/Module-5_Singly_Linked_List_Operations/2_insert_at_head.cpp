@@ -29,7 +29,7 @@ void insert_at_head(Node* &head, int val) //&head কারণ head pointer chan
     head = new_node;                //head এখন new node এ থাকবে। কারণ প্রথম Node head হয়
 } 
 
-void print_linked_list(Node* head)
+void print_linked_list(Node* head) // COMPLEXITY: O(1)
 {
     Node* tmp = head; //  temporary pointer এ head নিব যেন head change না হয়
     while(tmp != NULL) // pointer Null পর্যন্ত যেয়ে break করবে
