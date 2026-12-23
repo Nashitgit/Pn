@@ -1,0 +1,18 @@
+Linked List Operations:
+    Insertion
+        - at head
+        - at tail
+        - at any position
+
+    Deletion:
+        - at head
+        - at tail
+        -at any position
+
+    Printing:
+        -forward
+        - backward
+
+    Sorting:
+        - Ascending
+        - Descending
