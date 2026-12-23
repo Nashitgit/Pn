@@ -1,0 +1,6 @@
+5
+10
+20
+30
+40
+Size of Linked List: 5
