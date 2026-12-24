@@ -1,8 +1,1 @@
-10
-20
-99
-9
-30
-999
-40
-Size of Linked List: 7
+YES
