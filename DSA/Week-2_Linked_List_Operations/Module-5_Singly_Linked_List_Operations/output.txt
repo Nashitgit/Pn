@@ -1,6 +1,1 @@
-10
-20
-30
-200
-300
-Tail = 300
+In main function address of p: 0

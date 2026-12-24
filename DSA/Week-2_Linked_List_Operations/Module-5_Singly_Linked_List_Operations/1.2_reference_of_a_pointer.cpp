@@ -14,7 +14,7 @@ int main()
     fun(p);
 
 
-    cout << "In main function address of p: " << &p << endl;  //NULL
+    cout << "In main function address of p: " << p << endl;  //NULL
 
 
     return 0;
