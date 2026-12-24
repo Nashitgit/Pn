@@ -41,6 +41,19 @@ Insertion at Specific Position
     cout << "Size of Linked List: " << count << endl;
  }
 
+ 
+// int list_size(Node *head)
+// {
+//     int count = 0;
+//     while(head != NULL) {
+//         count++;
+//         head = head->next;
+//     }
+
+//     return count;
+// }
+
+
  int main()
  {
 
@@ -55,6 +68,8 @@ Insertion at Specific Position
 
 
     print_linked_list(head);
+
+    // list_size(head);
      
     return 0;
  }
