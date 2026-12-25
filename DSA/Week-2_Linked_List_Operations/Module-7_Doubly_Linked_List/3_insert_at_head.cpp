@@ -31,9 +31,15 @@ void print_forward(Node* head)
     }
 }
 
-void insert_at_head(Node* &head, int val) //same as singly list , just a line for prev node connect
+void insert_at_head(Node* &head,Node* &tail, int val) //same as singly list , just a line for prev node connect
 {
     Node* newnode = new Node(val);
+    if(head == NULL)
+    {
+        head = newnode;
+        tail = newnode;
+        return;
+    }
     newnode->next = head;
     head->prev = newnode; //prev node connect
     head = newnode;
@@ -51,8 +57,8 @@ int main()
     a->next = tail;
     tail->prev = a; //
 
-    insert_at_head(head,100);
-    insert_at_head(head,200);
+    insert_at_head(head,tail,100);
+    insert_at_head(head,tail,200);
 
     print_forward(head);
 
