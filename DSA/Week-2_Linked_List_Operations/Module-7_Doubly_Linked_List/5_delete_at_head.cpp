@@ -1,6 +1,6 @@
 //deletenode pointer
 // head change করে পরবর্তী node এ
-//delete node
+//delete node . corner case: node একটিই থাকলে  সেটা delete করার পর tail কেও NULL এ  move করাতে হবে এবং return করতে হবে। নাহলে head->prev এ NULL set করতে যেয়ে error আসবে
 //current head এর prev হবে NULL
 
 
@@ -31,7 +31,7 @@ void print_forward(Node* head)
     }
 }
 
-void delete_at_head(Node* &head, Node* tail)
+void delete_at_head(Node* &head, Node* &tail)
 {
     Node* deletenode = head;
     head = head->next;
