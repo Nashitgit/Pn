@@ -45,7 +45,7 @@ bool has_duplicate_value(Node* head)
 {
     for(Node* tmp = head; tmp->next != NULL; tmp=tmp->next ) // প্রথম node থেকে শেষের আগের node পর্যন্ত loop চলবে
     {
-        for(Node* tmp2 = tmp->next; tmp2 != NULL; tmp2=tmp2->next) // প্রথম node এর পরের node থেকে শেষের  node পর্যন্ত loop চলবে
+        for(Node* tmp2 = tmp->next; tmp2 != NULL; tmp2=tmp2->next) // প্রথম node এর পরের node থেকে শেষ  node পর্যন্ত loop চলবে
         {
             if(tmp->val == tmp2->val)
             {
