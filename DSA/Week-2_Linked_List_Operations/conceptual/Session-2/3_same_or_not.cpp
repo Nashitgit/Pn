@@ -1,4 +1,3 @@
-
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -38,12 +37,26 @@ void print_linked_list(Node *head)
     cout << endl;
 }
 
+int size_sll(Node *head)
+{
+    Node *tmp = head;
+    int cnt = 0;
+    while (tmp != NULL)
+    {
+        cnt++;
+        tmp = tmp->next;
+    }
+    return cnt;
+}
+
 int main()
 {
-    Node *head = NULL;
-    Node *tail = NULL;
-
-    int fre[101] = {0};
+    // int arr[10];
+    // int arr2[10];
+    Node *head1 = NULL;
+    Node *tail1 = NULL;
+    Node *head2 = NULL;
+    Node *tail2 = NULL;
 
     // SLL make
     int val;
@@ -54,26 +67,47 @@ int main()
         {
             break;
         }
-        if (fre[val] == 0)
-        {
-            fre[val]++;
-            insert_at_tail(head, tail, val);
-        }
+
+        insert_at_tail(head1, tail1, val);
     }
 
-    // // count in Frequency array
-    // Node *tmp = head;
-    // while (tmp != NULL)
-    // {
-    //     // cout << tmp->val << endl;
-    //     int v = tmp->val;
-    //     fre[v]++;
-    //     tmp = tmp->next;
-    // }
+    while (true)
+    {
+        cin >> val;
+        if (val == -1)
+        {
+            break;
+        }
+
+        insert_at_tail(head2, tail2, val);
+    }
 
     // SLL print
-    print_linked_list(head);
+    print_linked_list(head1);
+    print_linked_list(head2);
 
+    // size same or not
+    cout << size_sll(head1) << " " << size_sll(head2) << endl;
+    if (size_sll(head1) != size_sll(head2))
+    {
+        cout << "SLL Not Same" << endl;
+    }
+    else
+    {
+        Node *tmp1 = head1;
+        Node *tmp2 = head2;
+        while (tmp1 != NULL)
+        {
+            if (tmp1->val != tmp2->val)
+            {
+                cout << "SLL Not Same" << endl;
+                return 0;
+            }
+            tmp1 = tmp1->next;
+            tmp2 = tmp2->next;
+        }
+        cout << "SLL Same" << endl;
+    }
 
     return 0;
 }
