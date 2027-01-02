@@ -61,7 +61,7 @@ int main()
 			}
 
 			int right_large = 0;
-			for(int i = pos+1; i < n; i++)
+			for(int i = pos+1; i < n; i++) //right এ কয়টা large value আছে
 			{
 				if(a[i] > a[pos])
 					right_large++;

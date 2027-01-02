@@ -59,7 +59,7 @@ int main()
         while(a[0] != a[n-1]) //first element & last element সমান না হলে different value আছে
         {
             // a[n-1] = floor(a[n-1] / 2.0);
-            a[n-1] = a[n-1] / 2;
+            a[n-1] = a[n-1] / 2;		// last element কে ২ দিয়ে ভাগ 
             ans++;  // কতবার operation হচ্ছে count
             sort(a.begin(), a.end());
 
